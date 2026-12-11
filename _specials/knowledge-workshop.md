@@ -12,6 +12,8 @@ Organisations often focus on explicit knowledge only - things that can be writte
 
 Mapping these different types of knowledge helps reveal where the true value of an organization lies. While explicit knowledge is becoming increasingly accessible through AI, tacit and collective knowledge remain key sources of differentiation, innovation, and long-term effectiveness. By making these forms of knowledge visible, organizations can better protect what makes teams successful and ensure that critical capabilities continue to grow rather than disappear when people, technologies, or priorities change.
 
+We have written more about this in our post on [Four types of knowledge in development](https://www.qwan.eu/2025/11/25/types-of-knowledge-in-development).
+
 ## Benefits
 
 For your organisation, this workshop will help to:
